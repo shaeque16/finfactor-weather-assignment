@@ -10,7 +10,7 @@ import org.springframework.web.client.RestClient;
 @Service
 public class WeatherService {
 
-    @Value("${openweather.api}")
+    @Value("${openweather.api.key}")
     private String API_KEY;
 
     private static final String WEATHER_API = "https://api.openweathermap.org/data/2.5/weather?q={city}&appid={API_KEY}";
